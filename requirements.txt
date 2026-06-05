@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+groq
+plotly
+openpyxl
+pytest
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
